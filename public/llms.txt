@@ -1,0 +1,20 @@
+# SeoSonar
+
+> Free retro Windows 98-styled website SEO, Core Web Vitals, security headers, and 5-continent latency auditor by Rayane Zirha (Zirha Rayane).
+
+## Live App
+- URL: https://seosonar.rayane.top/
+- Source: https://github.com/zirharayane/SeoSonar
+- Author: Rayane Zirha (https://rayane.top/)
+
+## Key Features
+- **5-Continent Global Latency Probes**: Measure DNS, TLS, and TTFB response times from North America, Europe, Asia, South America, and Oceania.
+- **Technical & On-Page SEO Audit**: Inspect `<title>`, `<meta name="description">`, canonical URLs, Open Graph / Twitter Cards, heading hierarchy, `robots.txt`, `sitemap.xml`, and `llms.txt`.
+- **Core Web Vitals & Speed**: Desktop and Mobile performance scoring with actionable optimization hints.
+- **Security Headers Check**: Audit HSTS, CSP, X-Frame-Options, X-Content-Type-Options, and Referrer-Policy.
+- **Side-by-Side Site Comparison**: Compare two URLs head-to-head on latency, SEO score, and headers.
+- **No Sign-Up Required**: 100% free, instant browser-based audit with shareable report URLs.
+
+## Companion Tools
+- Porthole 98 (LAN, CGNAT & Port Reachability Scanner): https://porthole.rayane.top/
+- Portfolio: https://rayane.top/

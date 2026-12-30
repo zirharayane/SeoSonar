@@ -437,6 +437,12 @@
               Clear
             </button>
           </div>
+          <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 11px; color: #333333;">
+            <span>Try an example:</span>
+            <button type="button" class="win-btn" style="min-width: auto; padding: 1px 8px; font-size: 11px;" onclick="document.getElementById('scan-url-input').value='https://rayane.top'; document.getElementById('scanner-form').requestSubmit();">rayane.top</button>
+            <button type="button" class="win-btn" style="min-width: auto; padding: 1px 8px; font-size: 11px;" onclick="document.getElementById('scan-url-input').value='https://porthole.rayane.top'; document.getElementById('scanner-form').requestSubmit();">porthole.rayane.top</button>
+            <button type="button" class="win-btn" style="min-width: auto; padding: 1px 8px; font-size: 11px;" onclick="document.getElementById('scan-url-input').value='https://github.com'; document.getElementById('scanner-form').requestSubmit();">github.com</button>
+          </div>
           <div id="reopen-container" style="display: none; margin-top: 4px; text-align: center;">
             <button type="button" id="btn-reopen-scan" class="win-btn" style="min-width: auto; padding: 2px 10px; font-weight: bold;">
               Reopen Last Report

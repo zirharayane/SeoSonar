@@ -9,13 +9,13 @@
 [![Tech Stack](https://img.shields.io/badge/Stack-Vanilla%20HTML%20%2B%20CSS%20%2B%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
+![SeoSonar 98 screenshot](./docs/screenshot.png)
+
 ---
 
 ## Overview
 
-**SeoSonar 98** is a zero-framework, edge-accelerated website diagnostic tool pairing authentic Windows 98 desktop ergonomics with modern technical SEO and network auditing.
-
-Built by **Rayane Zirha (Zirha Rayane)**, SeoSonar inspects real-world website performance, Core Web Vitals lab data, technical crawl configurations, and global HTTP response latency across 5 continents in parallel.
+**SeoSonar 98** is a website diagnostic tool styled like Windows 98. It checks Core Web Vitals, on-page SEO tags, security headers, and HTTP response times from five regions without any frontend framework.
 
 ### Live Deployments & Author Links
 - **Production URL:** [https://seosonar.rayane.top](https://seosonar.rayane.top)
